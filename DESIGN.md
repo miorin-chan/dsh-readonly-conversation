@@ -18,7 +18,7 @@
 
 | 提供 | 不提供 |
 | --- | --- |
-| DSH 0.3.0-rc.4 对话区只读 DOM 契约常量（`NATIVE_OWNER`、`HOST_REENTRY`、`CONTROL_SELECTOR`、`BLOCKED_TRANSCRIPT_PLUGINS`、`BASE_READING_CONTROLS` 与可选预设片段） | 原生标题栏、右侧边栏、终端快捷键或侧栏标签清理 |
+| DSH 对话区只读 DOM 契约常量（`NATIVE_OWNER`、`HOST_REENTRY`、`CONTROL_SELECTOR`、`BLOCKED_TRANSCRIPT_PLUGINS`、`BASE_READING_CONTROLS` 与可选预设片段） | 原生标题栏、右侧边栏、终端快捷键或侧栏标签清理 |
 | `createReadonlyConversationGuard(options)`：同源产出 `allowed`、`handleEvent`、`css(rootSelector)` 与 `mountDocument` | `ARCHIVE_SAFE` 等跨插件服务契约（仍由 `@miorin/dsh-session-list/archive` 拥有） |
 | 面向真实持久化归档（`composer: 'resident'`、`allowBranch: true`、`safeAttr`、`readonlyViews`）与临时预览（`composer: 'hidden'`、无 `safeAttr`、`allowBranch: false`）的声明式参数化 | 舞台级全屏覆盖层、缩放动效或 `Escape` 弹层仲裁 |
 
