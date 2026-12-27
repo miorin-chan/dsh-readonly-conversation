@@ -66,6 +66,7 @@ export const BASE_READING_CONTROLS = [
   '[data-chat-history] > button',
   'nav button[data-index]',
   '[data-conversation-overscroll] + div > button:only-child',
+  '[data-chat-following-tail] > div + div > button:only-child',
   'button[data-turn-process]',
   'button[data-process-activity]',
   '[data-disclosure-row][aria-expanded]',

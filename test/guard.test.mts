@@ -314,6 +314,11 @@ test('mountDocument attaches and removes all capture listeners and no-ops withou
   assert.equal(registered.size, 0)
 })
 
+test('BASE_READING_CONTROLS covers both legacy and current chat return-to-bottom buttons', () => {
+  assert.ok(BASE_READING_CONTROLS.includes('[data-conversation-overscroll] + div > button:only-child'))
+  assert.ok(BASE_READING_CONTROLS.includes('[data-chat-following-tail] > div + div > button:only-child'))
+})
+
 test('emitted declaration file leaks no host, React, or Node imports or references', async () => {
   const dts = await readFile(new URL('../dist/index.d.ts', import.meta.url), 'utf8')
   assert.doesNotMatch(dts, /^\s*(import\b|\/\/\/\s*<reference\b)/m)
