@@ -1,6 +1,6 @@
 {
   "name": "@miorin/dsh-readonly-conversation",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "type": "module",
   "description": "Shared read-only conversation DOM guard and complementary scoped CSS for DeepSeek Harness client plugins.",
