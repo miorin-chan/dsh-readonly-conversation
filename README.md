@@ -54,5 +54,5 @@ const detach = previewGuard.mountDocument('.dsh-distill-native')
 
 ## Development
 
-Run `pnpm install --frozen-lockfile` and `npm run check`.
+Run `pnpm install --frozen-lockfile` and `pnpm run check`.
 The build writes `dist/`; consumer plugins inline `@miorin/dsh-readonly-conversation` from there at build time.

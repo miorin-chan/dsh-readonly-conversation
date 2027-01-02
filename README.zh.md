@@ -52,5 +52,5 @@ const detach = previewGuard.mountDocument('.dsh-distill-native')
 
 ## 开发
 
-运行 `pnpm install --frozen-lockfile` 与 `npm run check`。
+运行 `pnpm install --frozen-lockfile` 与 `pnpm run check`。
 构建产物写入 `dist/`；消费插件在构建时从该目录内联本包。
